@@ -1,0 +1,19 @@
+{
+  "name": "neoncore-tap-to-earn",
+  "version": "1.0.0",
+  "description": "Cyberpunk tap-to-earn Telegram mini app",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
